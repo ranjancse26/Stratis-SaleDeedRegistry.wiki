@@ -15,3 +15,9 @@ The following are the "Sale Deed Registry" Smart Contract States
 <li>Pay Application Transfer Fee</li>
 <li>Transfer Ownership</li>
 </ol>
+
+### Sale Deed Registration Process
+
+![alt text](
+https://raw.githubusercontent.com/ranjancse26/Stratis-SaleDeedRegistry/master/SaleDeedRegistry-Images/WinForm/SaleDeedRegistry.png
+ "Sale Deed Registration")
