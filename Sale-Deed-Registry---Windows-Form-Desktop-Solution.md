@@ -1,3 +1,10 @@
+## Please run the Windows Form App with the platform as x86
+
+The Sale Deed Registry Desktop App depends on Sqlite for managing the Person and AssetInfo. Hence the dependency with the Sqlite - SQLitePlatformWin32
+
+![alt text](
+https://raw.githubusercontent.com/ranjancse26/Stratis-SaleDeedRegistry/master/SaleDeedRegistry-Images/WinForm/Compile-x86.png "Compile with x86")
+
 The Desktop solution is designed for handling the property management and sale deed registration. The application is a lightweight solution that interacts with the SaleDeedRegistry smart contract via the Contract Swagger API. 
 
 Below is the application main screen.
