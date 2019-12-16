@@ -1,3 +1,10 @@
+## Please run the Windows Form App with the platform as x86
+
+The Sale Deed Registry Desktop App depends on Sqlite for managing the Person and AssetInfo. Hence the dependency with the Sqlite - SQLitePlatformWin32
+
+![alt text](
+https://raw.githubusercontent.com/ranjancse26/Stratis-SaleDeedRegistry/master/SaleDeedRegistry-Images/WinForm/Compile-x86.png "Compile with x86")
+
 ### Here are the instructions for testing the Sale Deed Registry Console App
 
 1) Please create three unique address for Buyer, Seller/Owner and Payee. We'll be using the Payee Address as a Contract Parameter.
