@@ -1,6 +1,8 @@
 ## Please run the Windows Form App with the platform as x86
 
-The Sale Deed Registry Desktop App depends on Sqlite for managing the Person and AssetInfo. Hence the dependency with the Sqlite - SQLitePlatformWin32
+As part of POC - The Sale Deed Registry Desktop App is designed to persist the property asset information on Sqlite. Hence the dependency with the Sqlite - SQLitePlatformWin32
+
+The future will be utilizing the true Blockchain DB like Bigchain DB.
 
 ![alt text](
 https://raw.githubusercontent.com/ranjancse26/Stratis-SaleDeedRegistry/master/SaleDeedRegistry-Images/WinForm/Compile-x86.png "Compile with x86")
